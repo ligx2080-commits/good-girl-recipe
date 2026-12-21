@@ -17,6 +17,7 @@ Check each supplier's IFRA/allergen limits; label date and ingredients.
 This is an inspired-by home blend, not the original perfume."""
 
 def main():
+    assert 1 <= len(RECIPE) <= 1000, len(RECIPE)
     print(RECIPE)
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     try:
