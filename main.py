@@ -9,7 +9,7 @@ Method: Wear gloves/eye protection, ventilate, keep away from flame.
 Weigh base notes first (tonka, cacao, vanilla), then florals
 (tuberose, jasmine), then almond and coffee. Stir 2 minutes in clean
 glass. Add 56.7 g perfumer's alcohol for ~15% strength, seal, shake.
-Macerate/cure 14 days in a dark cupboard; shake daily for 7 days,
+Macerate/cure 21 days in a dark cupboard; shake daily for 7 days,
 then rest. Optional: chill 24 h, paper-filter, bottle, rest 48 h.
 Safety: Patch-test diluted perfume on inner elbow; wait 24 h. Stop if
 redness/itching. Do not use on broken skin, face, children, or pets.
